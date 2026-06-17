@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Threads — Streetwear for the Bold</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">URBAN THREADS</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="shop.html">Categories</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <div class="nav-right">
+      <span class="nav-user" id="navUser"></span>
+      <a href="login.html" class="nav-user" id="navAuthLink">Login</a>
+      <a href="cart.html" class="cart-icon">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-shape s1"></div>
+    <div class="hero-shape s2"></div>
+    <div class="hero-shape s3"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">New Drop — Fall Collection</p>
+      <h1>WEAR THE<br>STREETS</h1>
+      <p>Premium streetwear for those who move different. Bold pieces, built to last.</p>
+      <div class="hero-btns">
+        <a href="shop.html" class="btn">Shop Collection</a>
+        <a href="#categories" class="btn btn-outline">Explore</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CATEGORIES -->
+  <section class="section" id="categories">
+    <div class="section-header reveal">
+      <h2>Shop by Category</h2>
+      <p>Find your fit across our signature collections</p>
+    </div>
+    <div class="category-grid">
+      <a href="shop.html" class="category-card reveal">
+        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=800&fit=crop" alt="Hoodies" />
+        <div class="category-card-label">
+          <h3>Hoodies</h3>
+          <span>Stay warm, stay fresh</span>
+        </div>
+      </a>
+      <a href="shop.html" class="category-card reveal">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=800&fit=crop" alt="T-Shirts" />
+        <div class="category-card-label">
+          <h3>T-Shirts</h3>
+          <span>Everyday essentials</span>
+        </div>
+      </a>
+      <a href="shop.html" class="category-card reveal">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=800&fit=crop" alt="Sneakers" />
+        <div class="category-card-label">
+          <h3>Sneakers</h3>
+          <span>Step up your game</span>
+        </div>
+      </a>
+      <a href="shop.html" class="category-card reveal">
+        <img src="https://images.unsplash.com/photo-1611923134239-b9be5816e23c?w=600&h=800&fit=crop" alt="Accessories" />
+        <div class="category-card-label">
+          <h3>Accessories</h3>
+          <span>Finish the look</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-header reveal">
+      <h2>Built Different</h2>
+      <p>Urban Threads is more than clothing — it's a statement. Designed in the city, made for the bold. Every piece is crafted with premium materials and an eye for detail that sets you apart from the crowd.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>URBAN THREADS</h3>
+        <p>Premium streetwear for those who move different. Wear the streets.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="shop.html">Hoodies</a>
+        <a href="shop.html">T-Shirts</a>
+        <a href="shop.html">Sneakers</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Urban Threads. All rights reserved.
+    </div>
+  </footer>
+
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
