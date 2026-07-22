@@ -1,7 +1,17 @@
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Content-Type = "text/html"
+[[redirects]]
+  from = "/shop"
+  to = "/shop.html"
+  status = 200
+
+[[redirects]]
+  from = "/login"
+  to = "/login.html"
+  status = 200
+
+[[redirects]]
+  from = "/cart"
+  to = "/cart.html"
+  status = 200
 
 [[headers]]
   for = "/*.js"
